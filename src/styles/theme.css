@@ -1,0 +1,44 @@
+:root {
+  --background: #fffdfa; /* Cream background */
+  --foreground: #2d1e1e; /* Dark brown for text */
+  
+  --primary: #d45d31; /* Soft orange/terracotta */
+  --primary-foreground: #ffffff;
+  
+  --secondary: #e6dfd3; /* Soft warm neutral */
+  --secondary-foreground: #2d1e1e;
+  
+  --accent: #5d7a5d; /* Subtle green accent */
+  --accent-foreground: #ffffff;
+  
+  --muted: #f5f0e8;
+  --muted-foreground: #6b5c5c;
+  
+  --card: #ffffff;
+  --card-foreground: #2d1e1e;
+  
+  --border: #e2d9cc;
+  
+  --radius: 0.75rem;
+}
+
+@theme {
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-cream: #fdfaf5;
+  --color-warm-brown: #2d1e1e;
+  --color-soft-orange: #d45d31;
+  --color-soft-green: #5d7a5d;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+  color: var(--warm-brown);
+}
